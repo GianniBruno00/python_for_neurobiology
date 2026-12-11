@@ -5,7 +5,7 @@
 def main():
     print("Degradation simulation of APP. Starting quantity: 100 ng")
     termination = deg()
-    print(f"Final quantity before degration stops: {termination} ng")
+    print(f"Final quantity before degradation stops: {termination} ng")
 
 def deg():
     """
