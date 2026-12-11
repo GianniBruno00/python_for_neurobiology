@@ -38,4 +38,4 @@ As my programming and mathematical skills develop, I aim to explore:
 
  - Mathematical modelling of neurodegenerative processes
 
-This repository is intended to document my progress, from fundamental Python concepts to more advanced computational approaches in neuroscience. While this may seem like a strange statement, I would like to point out that NO AI was used to write the codes. I'd rather create ugly working codes written by myself than perfect strings without understanding anything I've done. AI was used as a learning support instrument instead, paired with courses and theory.
+This repository is intended to document my progress, from fundamental Python concepts to more advanced computational approaches in neuroscience. While this may seem like a strange statement, I would like to point out that NO AI was used to write the codes. I'd rather create ugly working code written by myself than perfect-looking strings without understanding anything I've done. AI was used as a learning tool instead, alongside courses and theoretical studies.
