@@ -24,6 +24,34 @@ The program implements:
 
 This is an educational exercise, NOT a biologically validated kinetic model.
 
+# Update: 
+
+Linear Protein Degradation has been upgraded to:
+
+02 - Protein Sample Manager
+
+In addition to the previous project, this one also includes:
+
+- Object-Oriented Programming fundamentals
+
+- Special methods (__ init __ and __ repr __)
+
+- Dictionaries and dictionary comprehensions
+
+- Dynamic lists and object storage
+
+- Input validation and Boolean logic
+
+- String manipulation and formatting
+
+- Object retrieval through sequential search
+
+- Communication between functions and objects
+
+- Parameterized protein degradation simulations
+
+The program allows users to register multiple protein samples, retrieve their information from a predefined database, calculate protein concentrations, perform simplified degradation simulations based on individual protein masses, and retrieve previously stored samples. This project is part of my ongoing learning journey towards computational biology and computational neurobiology. It is intended for educational purposes rather than quantitative biological modelling.
+
 # Future directions
 
 As my programming and mathematical skills develop, I aim to explore:
